@@ -4,7 +4,7 @@ A Breakout/Arkanoid game written in **Intel 8086 assembly** for the Computer Arc
 
 The game is built on the *8086 Assembly – Pong* tutorial series by Programming Dimension. The second paddle of Pong was replaced by a wall of destructible bricks.
 
-**Video:** *(add the YouTube link here)*
+**Video:** https://youtu.be/g9w7GKALR_E?si=LFvmX4wmrcG71NiC
 
 | Title screen | Main menu | Level card |
 |---|---|---|
